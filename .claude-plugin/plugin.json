@@ -1,0 +1,6 @@
+{
+  "name": "editing-assets",
+  "version": "1.0.0",
+  "description": "Maps video and graphic editing needs (transitions, overlays, LUTs, VFX, SFX, music, fonts, DaVinci/Premiere packs, print templates) to folders in three Google Drive editing bundles, and explains how to apply each asset in Premiere Pro, DaVinci Resolve, Final Cut Pro, After Effects and CapCut.",
+  "keywords": ["video-editing", "assets", "luts", "transitions", "overlays", "davinci", "premiere"]
+}
