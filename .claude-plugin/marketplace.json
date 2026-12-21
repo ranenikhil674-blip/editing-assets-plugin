@@ -1,0 +1,7 @@
+{
+  "name": "editing-assets-local",
+  "owner": { "name": "local" },
+  "plugins": [
+    { "name": "editing-assets", "source": "./", "description": "Drive editing-asset map and apply guide." }
+  ]
+}
